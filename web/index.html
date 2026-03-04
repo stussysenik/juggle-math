@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JUGGLE MATH</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+
+    <!-- Help overlay (shown/hidden via JS) -->
+    <div id="help-overlay" class="hidden">
+        <div class="help-content">
+            <h1>JUGGLE MATH</h1>
+            <h2>Keyboard Controls</h2>
+            <table>
+                <tr><td>Tab</td><td>Cycle panels: JUGGLE → MATH → PATTERNS → HELP</td></tr>
+                <tr><td>Space</td><td>Play / Pause</td></tr>
+                <tr><td>↑ / ↓</td><td>Navigate pattern list</td></tr>
+                <tr><td>← / → or - / +</td><td>Adjust speed (0.1x – 3.0x)</td></tr>
+                <tr><td>Enter</td><td>Select highlighted pattern</td></tr>
+                <tr><td>Delete</td><td>Reset (pattern "3", speed 1.0)</td></tr>
+                <tr><td>?</td><td>Toggle this help</td></tr>
+                <tr><td>Escape</td><td>Close help</td></tr>
+                <tr><td>1 – 9</td><td>Quick-select pattern by index</td></tr>
+            </table>
+            <p class="hint">Press ? or Escape to close</p>
+        </div>
+    </div>
+
+    <!-- Status bar at bottom -->
+    <div id="status-bar">
+        <span id="status-left">JUGGLE MATH v1.0</span>
+        <span id="status-right">Loading...</span>
+    </div>
+
+    <!-- Load order matters: wasm_exec first, then our modules, then app last -->
+    <script src="wasm_exec.js"></script>
+    <script src="sprites.js"></script>
+    <script src="renderer.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
