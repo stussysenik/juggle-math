@@ -1,5 +1,7 @@
 # juggle-math
 
+- note: an experiment of trying to spin up a WASM-enabled visual of someone juggling
+
 Retro juggling simulator powered by Go/WASM and WebGPU. Visualizes siteswap patterns with real-time math breakdowns.
 
 ## Build & Run
